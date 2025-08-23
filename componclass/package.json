@@ -11,6 +11,7 @@
     "styled-components": "^6.1.19",
     "webpack-dev-server": "^5.2.2"
   },
+  "homepage": "https://artem-dykyi.github.io/componclasshw/",
   "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build --public-url ./",
